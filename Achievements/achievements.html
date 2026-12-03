@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Innovation Showcase - Achievements</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#f4f7fc;
+    color:#333;
+    overflow-x:hidden;
+}
+
+/* Hero Section */
+header{
+    background:linear-gradient(-45deg,#2563eb,#4f46e5,#9333ea,#ec4899);
+    background-size:400% 400%;
+    animation:gradient 8s ease infinite;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+/* Navigation Bar CSS */
+        .logo-name img {
+            height: 38px;
+            width: auto;
+            display: block;
+            object-fit: contain;
+        }
+
+        .logo-name {
+
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #FFFFFF;
+            font-size: 18px;
+            font-weight: bold;
+
+
+        }
+
+        .nav-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px 20px;
+            width: 100%;
+            background-color: #14213D;
+            color: #FFFFFF;
+            box-sizing: border-box;
+
+        }
+
+        .nav-list {
+            text-align: center;
+            justify-content: right;
+            align-items: center;
+            display: flex;
+            gap: 25px;
+            padding: 15px 60px;
+        }
+
+        .nav-list a:hover {
+            color: #457B9D;
+        }
+
+        .nav-list a {
+            color: #F1FAEE;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 900;
+            transition: color 0.3s ease;
+        }
+
+        .special-link {
+            background-color: #457B9D;
+            padding: 6px 14px;
+            border-radius: 6px;
+            color: #FFFFFF !important;
+        }
+
+        .special-link:hover {
+            background-color: #1D3557;
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 28px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #17132e;
+            color: white;
+            padding: 55px 8% 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 35px;
+            margin-bottom: 35px;
+        }
+
+        footer h3 {
+            margin-bottom: 18px;
+            color: #9d8bff;
+        }
+
+        footer p,
+        footer a {
+            color: #c2c0d0;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        footer a {
+            display: block;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: white;
+        }
+
+        .copyright {
+            border-top: 1px solid #37334c;
+            text-align: center;
+            padding-top: 20px;
+            font-size: 13px;
+            color: #aaa;
+        }
+
+        /* Mobile Navigation */
+        @media screen and (max-width: 1221px) {
+            .nav-bar {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                width: 100%;
+                padding: 8px 12px 12px;
+                margin: 0;
+                background-color: #14213D;
+                text-align: center;
+            }
+
+            .logo-name {
+                justify-content: center;
+                width: 100%;
+                gap: 8px;
+                font-size: 16px;
+            }
+
+            .logo-name img {
+                height: 30px;
+                width: 30px;
+                object-fit: contain;
+            }
+
+            .menu-toggle {
+                display: block;
+                align-self: center;
+                margin: 2px 0 5px;
+                padding: 0;
+                background: none;
+                border: none;
+                color: #FFFFFF;
+                font-size: 27px;
+                line-height: 1;
+                cursor: pointer;
+            }
+
+            .nav-list {
+                display: none;
+                width: 100%;
+                padding: 8px 0 0;
+                margin: 0;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 18px;
+            }
+
+            .nav-list.active {
+                display: flex;
+            }
+
+            .nav-list a {
+                color: #F1FAEE;
+                font-size: 14px;
+                font-weight: 700;
+                text-decoration: none;
+            }
+
+            .nav-list a:hover {
+                color: #457B9D;
+            }
+
+            .nav-list .special-link {
+                display: inline-block;
+                padding: 6px 14px;
+                background-color: #457B9D;
+                border-radius: 6px;
+                color: #FFFFFF !important;
+            }
+
+            .nav-list .special-link:hover {
+                background-color: #1D3557;
+            }
+        }
+
+        @media screen and (min-width: 1222px) {
+            .menu-toggle {
+                display: none;
+            }
+
+            .nav-list {
+                display: flex;
+            }
+        }
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* Stats Section */
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    padding:50px;
+}
+
+.card{
+    background:#fff;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h2{
+    color:#2563eb;
+    font-size:40px;
+}
+
+/* Projects */
+.projects{
+    padding:60px 40px;
+}
+
+.projects h2{
+    text-align:center;
+    margin-bottom:35px;
+    color:#222;
+    font-size:35px;
+}
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project-box{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:.4s;
+}
+
+.project-box:hover{
+    transform:translateY(-10px);
+}
+
+.project-box img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.project-box h3{
+    color:#4f46e5;
+    padding:15px 15px 10px;
+}
+
+.project-box p{
+    padding:0 15px 20px;
+}
+
+/* Timeline */
+.timeline{
+    padding:60px 20px;
+    background:white;
+}
+
+.timeline h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.timeline-item{
+    max-width:700px;
+    margin:20px auto;
+    padding-left:25px;
+    border-left:5px solid #4f46e5;
+}
+
+.timeline-item h3{
+    color:#4f46e5;
+}
+
+/* Awards */
+.awards{
+    padding:60px 20px;
+}
+
+.awards h2{
+    text-align:center;
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+.awards ul{
+    max-width:800px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.awards li{
+    line-height:2.2;
+    font-size:18px;
+}
+
+/* Testimonials */
+.testimonial{
+    background:#eef4ff;
+    padding:60px 20px;
+}
+
+.testimonial h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.testimonial-card{
+    max-width:700px;
+    margin:auto;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+
+.cta{
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+}
+
+.cta h2{
+    margin-bottom:15px;
+}
+
+.cta button{
+    margin-top:20px;
+    padding:14px 35px;
+    border:none;
+    background:white;
+    color:#2563eb;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.cta button:hover{
+    transform:scale(1.08);
+}
+
+/* Footer */
+
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:38px;
+    }
+}
+</style>
+</head>
+
+<body>
+<nav class="nav-bar">
+        <div class="logo-name">
+            <img src="../Authentication/logo.png" alt="Logo">
+
+            <span>Creativerse</span>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+            ☰
+        </button>
+        <div class="nav-list" id="navMenu">
+            <a href="../Home/homepagee.html">Home</a>
+            <a href="../Project Page/projects.html">Projects</a>
+            <a href="../Achievements/achievements.html">Achievements</a>
+            <a href="../Events & Hackathons/events&hacathon.html">Events & Hackathons</a>
+            <a href="../About Us/About_Us.html">About Us</a>
+            <a href="../Contact Us/contact_us.html">Contact Us</a>
+            <a href="../Authentication/register.html" class="special-link">Register</a>
+            <a href="../Authentication/login.html" class="special-link">Login</a>
+        </div>
+    </nav>
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("navMenu");
+
+        menuToggle.addEventListener("click", function () {
+            const isOpen = navMenu.classList.toggle("active");
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+        });
+    </script>
+
+<header>
+    <div class="hero">
+        <h1>Campus Innovation Achievements</h1>
+        <p>Celebrating Creativity, Innovation & Student Success</p>
+    </div>
+</header>
+
+<section class="stats">
+
+    <div class="card">
+        <h2 class="counter" data-target="50">0</h2>
+        <p>Innovative Projects</p>
+    </div>
+
+    <div class="card">
+        <h2 class="counter" data-target="10">0</h2>
+        <p>National Awards</p>
+    </div>
+
+    <div class="card">
+        <h2 class="counter" data-target="9">0</h2>
+        <p>Hackathon Wins</p>
+    </div>
+
+    <div class="card">
+        <h2 class="counter" data-target="18">0</h2>
+        <p>Patent Submissions</p>
+    </div>
+
+</section>
+
+<section class="projects">
+
+    <h2>Featured Student Achievements</h2>
+
+    <div class="project-container">
+
+        <div class="project-box">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="">
+            <h3>Smart Attendance System</h3>
+            <p>AI-powered attendance system selected in National Innovation Challenge.</p>
+        </div>
+
+        <div class="project-box">
+            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800" alt="">
+            <h3>Digital Assignment Reminder</h3>
+            <p>Web application helping students manage assignments and deadlines efficiently.</p>
+        </div>
+
+        <div class="project-box">
+            <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800" alt="">
+            <h3>Solar Energy Optimization</h3>
+            <p>IoT based solution developed to increase solar panel efficiency.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="timeline">
+
+    <h2>Innovation Journey</h2>
+
+    <div class="timeline-item">
+        <h3>2024</h3>
+        <p>Launch of Campus Innovation Showcase Program.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>2025</h3>
+        <p>Students won prestigious National Hackathon competitions.</p>
+    </div>
+
+    <div class="timeline-item">
+        <h3>2026</h3>
+        <p>Multiple startups and patent-worthy projects were recognized.</p>
+    </div>
+
+</section>
+
+<section class="awards">
+
+    <h2>Awards & Recognition</h2>
+
+    <ul>
+        <li>🏆 First Prize - National Hackathon</li>
+        <li>🏆 Best Innovation Award - TechFest</li>
+        <li>🏆 Startup Idea Challenge Runner-Up</li>
+        <li>🏆 Excellence in Research Award</li>
+        <li>🏆 Smart Campus Innovation Recognition</li>
+    </ul>
+
+</section>
+
+<section class="testimonial">
+
+    <h2>Student Success Story</h2>
+
+    <div class="testimonial-card">
+        <p>
+            "The Campus Innovation Showcase gave our team the opportunity
+            to present innovative ideas, gain industry recognition and
+            win a national-level innovation award."
+        </p>
+
+        <h4>– Team Innovators</h4>
+    </div>
+
+</section>
+
+<section class="cta">
+
+    <h2>Have an Innovative Idea?</h2>
+
+    <p>Showcase your project and inspire the next generation of innovators.</p>
+<a href="../Submit/submit.html">
+    <button>
+        Submit Project
+    </button>
+</a>
+
+</section>
+<footer id="contact">
+
+        <div class="footer-content">
+
+            <div>
+                <div class="logo">Creati<span>verse.</span></div>
+                <p style="margin-top:15px">
+                    Where Student's Creativity Comes Alive.
+                    <br>
+                    Discover. Innovate. Inspire.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="../Home/homepagee.html">Home</a>
+                <a href="../About Us/About_Us.html">About Us</a>
+                <a href="../Project Page/projects.html">Explore Projects</a>
+                <a href="../Events & Hackathons/events&hacathon.html">Events</a>
+            </div>
+
+            <div>
+                <h3>Our Platform</h3>
+                <a href="../Achievements/achievements.html">Achievements</a>
+                <a href="../Submit/submit.html">Submit Project</a>
+                <a href="../Authentication/register.html">Register</a>
+                <a href="../Contact Us/contact_us.html">Contact Us</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Creativerse | Campus Innovation Showcase.
+            All Rights Reserved.
+        </div>
+
+    </footer>
+    
+
+<script>
+const counters = document.querySelectorAll('.counter');
+
+counters.forEach(counter => {
+    const updateCounter = () => {
+        const target = +counter.getAttribute('data-target');
+        const count = +counter.innerText;
+
+        const increment = target / 100;
+
+        if(count < target){
+            counter.innerText = Math.ceil(count + increment);
+            setTimeout(updateCounter,20);
+        }
+        else{
+            counter.innerText = target + "+";
+        }
+    }
+    updateCounter();
+});
+</script>
+
+</body>
+</html>

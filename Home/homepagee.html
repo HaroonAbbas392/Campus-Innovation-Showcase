@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creativerse | Campus Innovation Showcase</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="homepage.css"">
+<style>
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+ <nav class=" nav-bar">
+    <div class="logo-name">
+        <img src="../Authentication/logo.png" alt="Logo">
+
+        <span>Creativerse</span>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+    </button>
+    <div class="nav-list" id="navMenu">
+        <a href="../Home/homepagee.html">Home</a>
+        <a href="../Project Page/projects.html">Projects</a>
+        <a href="../Achievements/achievements.html">Achievements</a>
+        <a href="../Events & Hackathons/events&hacathon.html">Events & Hackathons</a>
+        <a href="../About Us/About_Us.html">About Us</a>
+        <a href="../Contact Us/contact_us.html">Contact Us</a>
+        <a href="../Authentication/register.html" class="special-link">Register</a>
+        <a href="../Authentication/login.html" class="special-link">Login</a>
+    </div>
+    </nav>
+    <script>const menuToggle = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("navMenu");
+
+        menuToggle.addEventListener("click", () => {
+            const isOpen = navMenu.classList.toggle("active");
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+        });</script>
+
+    <!-- HERO -->
+    <div class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="tag">🚀 Creativerse </div>
+
+            <h1>
+                Where Ideas Become
+                <span>Innovation.</span>
+            </h1>
+
+            <p>
+                Welcome to Creativerse! Discover amazing student projects,
+                explore new technologies, participate in hackathons and
+                showcase your creativity to the world.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="../Project Page/projects.html" class="btn primary">Explore Projects →</a>
+                <a href="../Achievements/achievements.html" class="btn secondary">View Achievements</a>
+            </div>
+
+        </div>
+
+        <div class="hero-art">
+            💡
+        </div>
+
+    </div>
+
+
+    <section>
+
+        <div class="section-title">
+            <h2>Explore <span>Creativerse</span></h2>
+            <p>Everything you need to discover and showcase innovation.</p>
+        </div>
+
+        <div class="features">
+
+            <div class="feature-card">
+                <div class="icon">🎓</div>
+                <h3>Student Projects</h3>
+                <p>Explore innovative projects and creative solutions developed by talented students.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">🏆</div>
+                <h3>Achievements</h3>
+                <p>Celebrate student success, technical achievements, awards and recognitions.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon">🚀</div>
+                <h3>Hackathons & Events</h3>
+                <p>Discover exciting hackathons, upcoming events and opportunities to participate.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="projects" id="projects">
+
+        <div class="section-title">
+            <h2>Featured <span>Projects</span></h2>
+            <p>Discover creativity, technology and innovation.</p>
+        </div>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <div class="project-image purple">🤖</div>
+                <div class="project-info">
+                    <h3>Artificial Intelligence</h3>
+                    <p>Explore smart technology and AI-powered innovative ideas.</p>
+                    <a href="../Project Page/projects.html">View Project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image blue">🌐</div>
+                <div class="project-info">
+                    <h3>Web Development</h3>
+                    <p>Discover creative websites and modern web applications.</p>
+                    <a href="../Project Page/projects.html">View Project →</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image green">⚙️</div>
+                <div class="project-info">
+                    <h3>Smart Technology</h3>
+                    <p>Explore engineering solutions and technology-based innovations.</p>
+                    <a href="../Project Page/projects.html">View Project →</a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EVENTS -->
+    <section id="events">
+
+        <div class="section-title">
+            <h2>Hackathons & <span>Events</span></h2>
+            <p>Learn, collaborate and create something extraordinary.</p>
+        </div>
+
+        <div class="event-grid">
+
+            <div class="event-card">
+                <div class="icon">💡</div>
+                <h3>Innovation Challenge</h3>
+                <p>Share creative ideas and develop solutions to real-world problems.</p>
+            </div>
+
+            <div class="event-card">
+                <div class="icon">👨‍💻</div>
+                <h3>Coding Hackathon</h3>
+                <p>Work with other developers and test your coding skills.</p>
+            </div>
+
+            <div class="event-card">
+                <div class="icon">🎓</div>
+                <h3>Tech Showcase</h3>
+                <p>Present your latest technological projects and innovations.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="achievements" id="achievements">
+
+        <div class="section-title">
+            <h2>Student <span>Achievements</span></h2>
+            <p>Every great innovation begins with an idea.</p>
+        </div>
+
+        <div class="achievement-grid">
+
+            <div class="achievement-box">
+                <div class="icon">🥇</div>
+                <h3>Student Awards</h3>
+                <p>Recognizing outstanding talent and innovation.</p>
+            </div>
+
+            <div class="achievement-box">
+                <div class="icon">💡</div>
+                <h3>Creative Ideas</h3>
+                <p>Encouraging students to think beyond boundaries.</p>
+            </div>
+
+            <div class="achievement-box">
+                <div class="icon">🔬</div>
+                <h3>Technical Excellence</h3>
+                <p>Celebrating technology and research achievements.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="about" id="about">
+
+        <div class="about-content">
+
+            <h2>About <span style="color:#6546dc">Creativerse</span></h2>
+
+            <p>
+                Creativerse is a Campus Innovation Showcase platform
+                designed to bring student creativity and technology
+                together in one place.
+            </p>
+
+            <p>
+                Our mission is to provide students with an opportunity
+                to display their projects, share achievements, explore
+                hackathons and learn from one another.
+            </p>
+
+            <p>
+                This initiative supports SDG 9 – Industry, Innovation
+                and Infrastructure by encouraging innovation and
+                technological development.
+            </p>
+
+            <a href="../Contact Us/contact_us.html" class="btn primary">Join Our Community →</a>
+
+        </div>
+
+        <div class="about-image">
+            💡
+        </div>
+
+    </section>
+
+
+    <section class="submit-section" id="submit">
+
+        <h2>Have an Innovative Idea?</h2>
+
+        <p>
+            Your creativity deserves recognition.
+            Share your project and inspire other students!
+        </p>
+
+        <a href="../Submit/submit.html" class="btn primary">
+            Submit Your Project →
+        </a>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <div class="footer-content">
+
+            <div>
+                <div class="logo">Creati<span>verse.</span></div>
+                <p style="margin-top:15px">
+                    Where Student's Creativity Comes Alive.
+                    <br>
+                    Discover. Innovate. Inspire.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="../Home/homepagee.html">Home</a>
+                <a href="../About Us/About_Us.html">About Us</a>
+                <a href="../Project Page/projects.html">Explore Projects</a>
+                <a href="../Events & Hackathons/events&hacathon.html">Events</a>
+            </div>
+
+            <div>
+                <h3>Our Platform</h3>
+                <a href="../Achievements/achievements.html">Achievements</a>
+                <a href="../Submit/submit.html">Submit Project</a>
+                <a href="../Authentication/register.html">Register</a>
+                <a href="../Contact Us/contact_us.html">Contact Us</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Creativerse | Campus Innovation Showcase.
+            All Rights Reserved.
+        </div>
+
+    </footer>
+
+    <script> 
+
+    function toggleMenu() {
+    document.getElementById("navbar").classList.toggle("active");
+    }
+
+    function closeMenu() {
+    document.getElementById("navbar").classList.remove("active");
+     }
+
+    </script>
+
+    </body>
+
+</html>

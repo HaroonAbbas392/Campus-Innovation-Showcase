@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events & Hackathons | Creativerse</title>
+    <link rel="stylesheet" href="events&hackathon.css">
+</head>
+<body>
+
+<main>
+
+    <nav class=" nav-bar">
+    <div class="logo-name">
+        <img src="../Authentication/logo.png" alt="Logo">
+
+        <span>Creativerse</span>
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+        ☰
+    </button>
+    <div class="nav-list" id="navMenu">
+        <a href="../Home/homepagee.html">Home</a>
+        <a href="../Project Page/projects.html">Projects</a>
+        <a href="../Achievements/achievements.html">Achievements</a>
+        <a href="../Events & Hackathons/events&hacathon.html">Events & Hackathons</a>
+        <a href="../About Us/About_Us.html">About Us</a>
+        <a href="../Contact Us/contact_us.html">Contact Us</a>
+        <a href="../Authentication/register.html" class="special-link">Register</a>
+        <a href="../Authentication/login.html" class="special-link">Login</a>
+    </div>
+    </nav>
+    <script>const menuToggle = document.getElementById("menuToggle");
+        const navMenu = document.getElementById("navMenu");
+
+        menuToggle.addEventListener("click", () => {
+            const isOpen = navMenu.classList.toggle("active");
+            menuToggle.setAttribute("aria-expanded", isOpen);
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+        });</script>
+
+    <!-- Hero Section -->
+    <section class="events-hero">
+        <span class="tag">CREATIVERSE COMMUNITY</span>
+        <h1>Events & <span>Hackathons</span></h1>
+        <p>
+            Discover exciting opportunities, collaborate with talented
+            minds and turn your ideas into something extraordinary.
+        </p>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section">
+
+        <div class="section-heading">
+            <h2>Explore Our Events</h2>
+            <p>Learn, create, compete and showcase your talent.</p>
+        </div>
+
+        <div class="events-grid">
+
+            <!-- Innovation Challenge -->
+            <div class="event-card">
+                <div class="event-icon">💡</div>
+                <h3>Innovation Challenge</h3>
+
+                <p>
+                    Share creative ideas and develop solutions
+                    to real-world problems.
+                </p>
+
+                <div class="event-details">
+                    <h4>About the Event</h4>
+                    <p>
+                        The Innovation Challenge encourages students
+                        to think creatively and develop innovative
+                        solutions to everyday problems. Participants
+                        can present ideas, prototypes or working models.
+                    </p>
+
+                    <h4>What You Can Do</h4>
+                    <ul>
+                        <li>Identify real-world problems.</li>
+                        <li>Develop creative and practical solutions.</li>
+                        <li>Present your ideas to evaluators.</li>
+                        <li>Receive feedback on your innovation.</li>
+                    </ul>
+
+                    <h4>Who Can Participate?</h4>
+                    <p>
+                        Students interested in creativity, problem-solving
+                        and developing new ideas. Individual and team
+                        participation can be accommodated.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Coding Hackathon -->
+            <div class="event-card">
+                <div class="event-icon">👨‍💻</div>
+                <h3>Coding Hackathon</h3>
+
+                <p>
+                    Work with other developers and test
+                    your coding skills.
+                </p>
+
+                <div class="event-details">
+                    <h4>About the Event</h4>
+                    <p>
+                        A coding hackathon brings students together
+                        to build technology-based solutions within
+                        a limited time. Participants collaborate,
+                        brainstorm and turn their ideas into working
+                        prototypes.
+                    </p>
+
+                    <h4>What You Can Do</h4>
+                    <ul>
+                        <li>Build websites, applications or tools.</li>
+                        <li>Work on real-world problem statements.</li>
+                        <li>Collaborate with fellow developers.</li>
+                        <li>Present your final project.</li>
+                    </ul>
+
+                    <h4>Who Can Participate?</h4>
+                    <p>
+                        Students interested in programming,
+                        web development, app development,
+                        AI/ML and technology.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Tech Showcase -->
+            <div class="event-card">
+                <div class="event-icon">🎓</div>
+                <h3>Tech Showcase</h3>
+
+                <p>
+                    Present your latest technological
+                    projects and innovations.
+                </p>
+
+                <div class="event-details">
+                    <h4>About the Event</h4>
+                    <p>
+                        Tech Showcase provides a platform for students
+                        to display their completed projects, demonstrate
+                        their technical skills and share their work
+                        with the college community.
+                    </p>
+
+                    <h4>What You Can Do</h4>
+                    <ul>
+                        <li>Display your completed projects.</li>
+                        <li>Demonstrate how your project works.</li>
+                        <li>Explain the technologies you used.</li>
+                        <li>Interact with other creators.</li>
+                    </ul>
+
+                    <h4>Who Can Participate?</h4>
+                    <p>
+                        Students who have developed software,
+                        hardware, research projects or other
+                        technology-based innovations.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Hackathon Details -->
+    <section class="hackathon-section">
+
+        <div class="hackathon-content">
+            <span class="tag">BUILD SOMETHING AMAZING</span>
+
+            <h2>Think. Code. <span>Innovate.</span></h2>
+
+            <p>
+                Hackathons are more than just coding competitions.
+                They bring together creative minds to solve challenges,
+                experiment with technology and build something meaningful.
+            </p>
+
+            <h3>How Does It Work?</h3>
+
+            <div class="hackathon-steps">
+
+                <div class="step">
+                    <span>01</span>
+                    <div>
+                        <h4>Choose a Problem</h4>
+                        <p>
+                            Select a problem statement or come up
+                            with an innovative idea.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <span>02</span>
+                    <div>
+                        <h4>Build Your Solution</h4>
+                        <p>
+                            Collaborate with your team and develop
+                            a working prototype.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <span>03</span>
+                    <div>
+                        <h4>Present Your Project</h4>
+                        <p>
+                            Demonstrate your solution and explain
+                            how it addresses the problem.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <span>04</span>
+                    <div>
+                        <h4>Get Evaluated</h4>
+                        <p>
+                            Your work can be evaluated on creativity,
+                            usefulness and implementation.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="hackathon-visual">
+            <div class="visual-icon">🚀</div>
+            <h3>Ideas into Innovation</h3>
+            <p>Where creativity meets technology.</p>
+        </div>
+
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="why-section">
+
+        <h2>Why Participate?</h2>
+        <p class="why-subtitle">
+            Every event is an opportunity to learn something new.
+        </p>
+
+        <div class="benefits-grid">
+
+            <div class="benefit">
+                <span>🤝</span>
+                <h3>Teamwork</h3>
+                <p>
+                    Connect and collaborate with other students
+                    to achieve common goals.
+                </p>
+            </div>
+
+            <div class="benefit">
+                <span>🧠</span>
+                <h3>Learn & Grow</h3>
+                <p>
+                    Improve your skills by working on practical
+                    challenges and new ideas.
+                </p>
+            </div>
+
+            <div class="benefit">
+                <span>🏆</span>
+                <h3>Get Recognized</h3>
+                <p>
+                    Showcase your work and let others discover
+                    your creativity and talent.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+</main>
+<footer id="contact">
+
+        <div class="footer-content">
+
+            <div>
+                <div class="logo">Creati<span>verse.</span></div>
+                <p style="margin-top:15px">
+                    Where Student's Creativity Comes Alive.
+                    <br>
+                    Discover. Innovate. Inspire.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="../Home/homepagee.html">Home</a>
+                <a href="../About Us/About_Us.html">About Us</a>
+                <a href="../Project Page/projects.html">Explore Projects</a>
+                <a href="../Events & Hackathons/events&hacathon.html">Events</a>
+            </div>
+
+            <div>
+                <h3>Our Platform</h3>
+                <a href="../Achievements/achievements.html">Achievements</a>
+                <a href="../Submit/submit.html">Submit Project</a>
+                <a href="../Authentication/register.html">Register</a>
+                <a href="../Contact Us/contact_us.html">Contact Us</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Creativerse | Campus Innovation Showcase.
+            All Rights Reserved.
+        </div>
+
+    </footer>
+
+</body>
+</html>
+

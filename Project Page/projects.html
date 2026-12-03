@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Projects</title>
+  <link rel="stylesheet" href="projects.css">
+</head>
+
+<body>
+
+<nav class="nav-bar">
+        <div class="logo-name">
+            <img src="../Authentication/logo.png" alt="Logo">
+            
+            <span>Creativerse</span>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+    ☰
+  </button>
+        <div class="nav-list" id="navMenu">
+            <a href="../Home/homepagee.html">Home</a>
+            <a href="../Project Page/projects.html" >Projects</a>
+            <a href="../Achievements/achievements.html">Achievements</a>
+            <a href="../Events & Hackathons/events&hacathon.html">Events & Hackathons</a>
+            <a href="../About Us/About_Us.html" >About Us</a>
+            <a href="../Contact Us/contact_us.html">Contact Us</a>
+            <a href="../Authentication/register.html" class="special-link">Register</a>
+            <a href="../Authentication/login.html" class="special-link">Login</a>
+        </div>
+    </nav>
+<script>const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navMenu.classList.toggle("active");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+});</script>
+  <main class="page">
+    <section class="heading">
+      
+      <h1>Explore Projects</h1>
+      <p>Discover projects made by our students which solve real life problems.</p>
+    </section>
+
+    <section class="controls">
+      <input type="text" id="searchBox" placeholder="Search projects..." onkeyup="showProjects()">
+      <div class="filters">
+        <button class="active" onclick="filterProjects('All', this)">All</button>
+        <button onclick="filterProjects('Web Development', this)">Web Development</button>
+        <button onclick="filterProjects('AI / ML', this)">AI / ML</button>
+        <button onclick="filterProjects('IoT / Hardware', this)">IoT / Hardware</button>
+        <button onclick="filterProjects('Other', this)">Other</button>
+      </div>
+    </section>
+
+    <p class="result-text" id="resultText">All projects</p>
+    <section class="project-grid" id="projectGrid"></section>
+    <p class="empty-message" id="emptyMessage" style="display:none;">No projects found. Try another search.</p>
+  </main>
+
+  <script>
+    
+    var projects = [
+      {
+        id: "smart-attendance",
+        title: "Smart Attendance System",
+        category: "AI / ML",
+        description: "A student-focused system designed to make attendance tracking simpler.",
+        image: "images/smart-attendance.jpg",
+        technologies: "Python, Machine Learning, HTML, CSS",
+        student: "Aarav Sharma"
+      },
+      {
+        id: "campus-connect",
+        title: "Campus Connect",
+        category: "Web Development",
+        description: "A central place for students to find campus updates and activities.",
+        image: "images/campus-connect.jpg",
+        technologies: "HTML, CSS, JavaScript",
+        student: "Manish Gupta"
+      },
+      {
+        id: "smart-irrigation",
+        title: "Smart Irrigation Monitor",
+        category: "IoT / Hardware",
+        description: "A prototype that uses sensor readings to support better watering decisions.",
+        image: "images/smart-irrigation.jpg",
+        technologies: "Arduino, Sensors, C++",
+        student: "Rohan Das"
+      },
+      {
+        id: "waste-segregation",
+        title: "Waste Segregation Assistant",
+        category: "Other",
+        description: "A student project exploring ways to make waste segregation easier.",
+        image: "images/waste-segregation.jpg",
+        technologies: "Research, Prototype, Design",
+        student: "Ishita Jain"
+      },
+      {
+        id: "study-planner",
+        title: "Study Planner",
+        category: "Web Development",
+        description: "A simple planner to organise study tasks, deadlines and goals.",
+        image: "images/study-planner.jpg",
+        technologies: "HTML, CSS, JavaScript",
+        student: "Simran Kaur"
+      },
+      {
+        id: "energy-monitor",
+        title: "Energy Usage Monitor",
+        category: "IoT / Hardware",
+        description: "A project idea for monitoring electricity usage.",
+        image: "images/energy-monitor.jpg",
+        technologies: "ESP32, Sensors, IoT",
+        student: "Aditya Mehta"
+      },
+      {
+        id: "assignment-reminder",
+        title: "Digital Assignment Reminder",
+        category: "Web Development",
+        description: "Web application helping students manage assignments and deadlines efficiently.",
+        image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800",
+        technologies: "HTML, CSS, JavaScript",
+        student: "Ramesh Singh"
+      },
+      {
+        id: "energy-optimization",
+        title: "Solar Energy Optimization",
+        category: "IoT / Hardware",
+        description: "IoT based solution developed to increase solar panel efficiency.",
+        image: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+        technologies: "ESP32, Sensors, IoT",
+        student: "Ishita Gupta"
+      }
+    ];
+
+    var selectedCategory = "All";
+
+    function showProjects() {
+      var searchText = document.getElementById("searchBox").value.toLowerCase();
+      var grid = document.getElementById("projectGrid");
+      var count = 0;
+      grid.innerHTML = "";
+
+      for (var i = 0; i < projects.length; i++) {
+        var p = projects[i];
+        var details = (p.title + " " + p.description + " " + p.technologies + " " + p.student).toLowerCase();
+
+        if ((selectedCategory == "All" || p.category == selectedCategory) && details.indexOf(searchText) != -1) {
+          count = count + 1;
+          grid.innerHTML += `
+            <article class="project-card">
+              <img src="${p.image}" alt="${p.title}" class="project-image">
+              <div class="card-content">
+                <span class="category">${p.category}</span>
+                <h2>${p.title}</h2>
+                <p>${p.description}</p>
+                <div class="tags">${p.technologies}</div>
+                <div class="card-bottom">
+                  <small>By ${p.student}</small>
+                  <a href="project-details.html?id=${p.id}" class="details-button">View Details →</a>
+                </div>
+              </div>
+            </article>`;
+        }
+      }
+
+      document.getElementById("resultText").innerText = "Showing " + count + " project(s)";
+      if (count == 0) {
+        document.getElementById("emptyMessage").style.display = "block";
+      } else {
+        document.getElementById("emptyMessage").style.display = "none";
+      }
+    }
+
+    function filterProjects(category, clickedButton) {
+      selectedCategory = category;
+      var buttons = document.querySelectorAll(".filters button");
+
+      for (var i = 0; i < buttons.length; i++) {
+        buttons[i].classList.remove("active");
+      }
+
+      clickedButton.classList.add("active");
+      showProjects();
+    }
+
+    showProjects();
+  </script>
+  <footer id="contact">
+
+        <div class="footer-content">
+
+            <div>
+                <div class="logo">Creati<span>verse.</span></div>
+                <p style="margin-top:15px">
+                    Where Student's Creativity Comes Alive.
+                    <br>
+                    Discover. Innovate. Inspire.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="../Home/homepagee.html">Home</a>
+                <a href="../About Us/About_Us.html">About Us</a>
+                <a href="../Project Page/projects.html">Explore Projects</a>
+                <a href="../Events & Hackathons/events&hacathon.html">Events</a>
+            </div>
+
+            <div>
+                <h3>Our Platform</h3>
+                <a href="../Achievements/achievements.html">Achievements</a>
+                <a href="../Submit/submit.html">Submit Project</a>
+                <a href="../Authentication/register.html">Register</a>
+                <a href="../Contact Us/contact_us.html">Contact Us</a>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Creativerse | Campus Innovation Showcase.
+            All Rights Reserved.
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,232 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #F1FAEE;
+    font-family: Arial, sans-serif;
+}
+
+
+.loginpage {
+    display: grid;
+    grid-template-columns: 45% 55%;
+    width: min(900px, 100%);
+    min-height: 520px;
+    background-color: #14213D;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 12px 35px rgba(84, 20, 40, 0.14);
+}
+
+
+.logoimg {
+    min-width: 0;
+    min-height: 520px;
+    background-color: #E9DDE1;
+    overflow: hidden;
+}
+
+.logoimg img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.section {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 42px 38px;
+    background-color: #14213D;
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.section h1 {
+    margin: 0 0 10px;
+    color: #FFFFFF;
+    font-size: clamp(1.7rem, 3vw, 2.2rem);
+}
+
+.section .subtitle {
+    margin: 0 0 28px;
+    color: #F8F5F5;
+}
+
+/* ---------- Form ---------- */
+.section form {
+    width: 100%;
+    max-width: 390px;
+}
+
+.form-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 90px minmax(0, 1fr);
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+}
+
+.form-row label {
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.form-row input {
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    padding: 11px 12px;
+    border: 1px solid #457B9D;
+    border-radius: 6px;
+    background-color: #FFFFFF;
+    color: #14213D;
+    font: inherit;
+    font-size: 0.9rem;
+}
+
+.form-row input:focus {
+    outline: 3px solid rgba(233, 221, 225, 0.55);
+    border-color: #E9DDE1;
+}
+
+/* ---------- Login button and links ---------- */
+.submit1 {
+    display: block;
+    min-width: 112px;
+    margin: 28px auto 0;
+    padding: 12px 25px;
+    border: 0;
+    border-radius: 6px;
+    background-color: #457B9D;
+    color: #FFFFFF;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.submit1:hover {
+    background-color: #1D3557;
+    transform: translateY(-1px);
+}
+
+.section .signup {
+    margin: 20px 0 0;
+}
+
+.section .forgot {
+    margin: 10px 0 0;
+}
+
+.section a {
+    color: #F1FAEE;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.section a:hover {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+.back-home{
+    color: F1FAEE;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+/* ---------- Mobile layout: image on top, form below ---------- */
+@media screen and (max-width: 768px) {
+    body {
+        align-items: flex-start;
+        padding: 20px 0;
+    }
+
+    .loginpage {
+        grid-template-columns: 1fr;
+        width: min(430px, 92%);
+        min-height: 0;
+        margin: auto;
+    }
+
+    .logoimg {
+        width: 100%;
+        min-height: 0;
+        height: 210px;
+    }
+
+    .logoimg img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .section {
+        width: 100%;
+        padding: 30px 22px;
+    }
+
+    .section h1 {
+        font-size: 1.7rem;
+    }
+
+    .section .subtitle {
+        margin-bottom: 24px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 7px;
+    }
+
+    .form-fields {
+        gap: 15px;
+    }
+
+    .submit1 {
+        width: 100%;
+        margin-top: 24px;
+    }
+}
+
+/* Extra-small phones */
+@media screen and (max-width: 360px) {
+    body {
+        padding: 12px 0;
+    }
+
+    .loginpage {
+        width: 94%;
+    }
+
+    .logoimg {
+        height: 175px;
+    }
+
+    .section {
+        padding: 25px 17px;
+    }
+}

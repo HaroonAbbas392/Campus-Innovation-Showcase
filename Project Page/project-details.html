@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Details</title>
+  <link rel="stylesheet" href="projects.css">
+</head>
+
+<body>
+
+
+  <main class="page detail-page">
+    <a href="projects.html" class="back-link">← Back to Projects</a>
+    <section id="projectInfo"></section>
+  </main>
+
+  <script>
+
+    var projects = [
+      {
+        id: "smart-attendance",
+        title: "Smart Attendance System",
+        category: "AI / ML",
+        image: "images/smart-attendance.jpg",
+        summary: "A student-focused system designed to make attendance tracking simpler.",
+        problem: "Manual attendance can take time and make record management difficult.",
+        solution: "This project explores a digital approach to recording and managing attendance.",
+        technologies: "Python, Machine Learning, HTML, CSS",
+        team: "Aarav Sharma, Riya Verma, Kunal Singh"
+      },
+      {
+        id: "campus-connect",
+        title: "Campus Connect",
+        category: "Web Development",
+        image: "images/campus-connect.jpg",
+        summary: "A central place for students to find campus updates and activities.",
+        problem: "Campus information can be spread across different channels.",
+        solution: "The website brings selected campus information together in one place.",
+        technologies: "HTML, CSS, JavaScript",
+        team: "Mehak Gupta, Dev Patel"
+      },
+      {
+        id: "smart-irrigation",
+        title: "Smart Irrigation Monitor",
+        category: "IoT / Hardware",
+        image: "images/smart-irrigation.jpg",
+        summary: "A prototype that uses sensor readings to support better watering decisions.",
+        problem: "Watering plants without checking soil conditions can waste water.",
+        solution: "The prototype uses soil-moisture readings to help indicate when watering may be needed.",
+        technologies: "Arduino, Sensors, C++",
+        team: "Rohan Das, Ananya Roy"
+      },
+      {
+        id: "waste-segregation",
+        title: "Waste Segregation Assistant",
+        category: "Other",
+        image: "images/waste-segregation.jpg",
+        summary: "A student project exploring ways to make waste segregation easier.",
+        problem: "People may find it difficult to identify the right bin for different kinds of waste.",
+        solution: "The project explores a simple guide to help users sort waste.",
+        technologies: "Research, Prototype, Design",
+        team: "Ishita Jain, Nikhil Rao"
+      },
+      {
+        id: "study-planner",
+        title: "Study Planner",
+        category: "Web Development",
+        image: "images/study-planner.jpg",
+        summary: "A simple planner to organise study tasks, deadlines and goals.",
+        problem: "Students can find it difficult to keep track of multiple academic tasks.",
+        solution: "The planner presents tasks and deadlines in a more organised format.",
+        technologies: "HTML, CSS, JavaScript",
+        team: "Simran Kaur"
+      },
+      {
+        id: "energy-monitor",
+        title: "Energy Usage Monitor",
+        category: "IoT / Hardware",
+        image: "images/energy-monitor.jpg",
+        summary: "A project idea for monitoring electricity usage.",
+        problem: "Users may not have a clear view of how much electricity devices consume.",
+        solution: "The project explores collecting and displaying basic energy-use information.",
+        technologies: "ESP32, Sensors, IoT",
+        team: "Aditya Mehta, Priya Nair"
+      },
+      {
+        id: "assignment-reminder",
+        title: "Digital Assignment Reminder",
+        category: "Web Development",
+        image: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800",
+        summary: "A web application helping students manage assignments and deadlines efficiently.",
+        problem: "Students may struggle to keep track of multiple assignments, submission deadlines and pending academic tasks.",
+        solution: "The project provides a digital platform to organize assignments and help students keep track of upcoming deadlines.",
+        technologies: "HTML, CSS, JavaScript",
+        team: "Ramesh Singh"
+      },
+      {
+        id: "energy-optimization",
+        title: "Solar Energy Optimization",
+        category: "IoT / Hardware",
+        image: "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800",
+        summary: "An IoT-based solution developed to increase solar panel efficiency.",
+        problem: "Solar panels may not always operate at their optimal efficiency under changing environmental conditions.",
+        solution: "The project explores using ESP32 and sensors to collect information and support solar panel efficiency optimization.",
+        technologies: "ESP32, Sensors, IoT",
+        team: "Ishita Gupta"
+      }
+    ];
+
+    var currentURL = window.location.href;
+    var projectID = "";
+
+    if (currentURL.indexOf("?id=") != -1) {
+      projectID = currentURL.split("?id=")[1];
+    }
+
+    var selectedProject = null;
+
+    for (var i = 0; i < projects.length; i++) {
+      if (projects[i].id == projectID) {
+        selectedProject = projects[i];
+      }
+    }
+
+    if (selectedProject != null) {
+      document.getElementById("projectInfo").innerHTML = `
+        <article class="detail-card">
+          <img src="${selectedProject.image}" alt="${selectedProject.title}" class="detail-image">
+          <div class="detail-content">
+            <span class="category">${selectedProject.category}</span>
+            <h1>${selectedProject.title}</h1>
+            <p class="detail-summary">${selectedProject.summary}</p>
+
+            <h2>Problem Statement</h2>
+            <p>${selectedProject.problem}</p>
+
+            <h2>Proposed Solution</h2>
+            <p>${selectedProject.solution}</p>
+
+            <h2>Technologies Used</h2>
+            <p>${selectedProject.technologies}</p>
+
+            <h2>Team Members</h2>
+            <p>${selectedProject.team}</p>
+          </div>
+        </article>`;
+      document.title = selectedProject.title + " | Creativerse";
+    } else {
+      document.getElementById("projectInfo").innerHTML = "<p class='empty-message'>Project not found. Please go back and select a project.</p>";
+    }
+  </script>
+</body>
+
+</html>
